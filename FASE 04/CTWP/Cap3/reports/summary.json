@@ -1,0 +1,131 @@
+{
+  "dataset": {
+    "source": "UCI Machine Learning Repository - Seeds Dataset",
+    "url": "https://archive.ics.uci.edu/dataset/236/seeds",
+    "instances": 210,
+    "features": 7,
+    "missing_values": 0,
+    "classes": {
+      "Kama": 70,
+      "Rosa": 70,
+      "Canadian": 70
+    }
+  },
+  "best_model": {
+    "name": "Random Forest",
+    "accuracy": 0.9047619047619048,
+    "precision_macro": 0.9111858076563958,
+    "recall_macro": 0.9047619047619048,
+    "f1_macro": 0.9025098979332388,
+    "best_params": {
+      "model__max_depth": null,
+      "model__min_samples_leaf": 1,
+      "model__n_estimators": 350
+    }
+  },
+  "baseline": [
+    {
+      "modelo": "Random Forest",
+      "otimizado": false,
+      "acuracia": 0.9206349206349206,
+      "precisao_macro": 0.923941798941799,
+      "recall_macro": 0.9206349206349206,
+      "f1_macro": 0.9191697191697191
+    },
+    {
+      "modelo": "KNN",
+      "otimizado": false,
+      "acuracia": 0.873015873015873,
+      "precisao_macro": 0.8721441284370345,
+      "recall_macro": 0.8730158730158729,
+      "f1_macro": 0.8712842712842713
+    },
+    {
+      "modelo": "SVM",
+      "otimizado": false,
+      "acuracia": 0.873015873015873,
+      "precisao_macro": 0.8721441284370345,
+      "recall_macro": 0.8730158730158729,
+      "f1_macro": 0.8712842712842713
+    },
+    {
+      "modelo": "Logistic Regression",
+      "otimizado": false,
+      "acuracia": 0.8571428571428571,
+      "precisao_macro": 0.8571428571428572,
+      "recall_macro": 0.8571428571428571,
+      "f1_macro": 0.8542938542938542
+    },
+    {
+      "modelo": "Naive Bayes",
+      "otimizado": false,
+      "acuracia": 0.8253968253968254,
+      "precisao_macro": 0.8339275103980986,
+      "recall_macro": 0.8253968253968255,
+      "f1_macro": 0.8250600661861371
+    }
+  ],
+  "optimized": [
+    {
+      "modelo": "Random Forest",
+      "otimizado": true,
+      "acuracia": 0.9047619047619048,
+      "precisao_macro": 0.9111858076563958,
+      "recall_macro": 0.9047619047619048,
+      "f1_macro": 0.9025098979332388
+    },
+    {
+      "modelo": "Logistic Regression",
+      "otimizado": true,
+      "acuracia": 0.8888888888888888,
+      "precisao_macro": 0.889855072463768,
+      "recall_macro": 0.888888888888889,
+      "f1_macro": 0.8883961566888395
+    },
+    {
+      "modelo": "KNN",
+      "otimizado": true,
+      "acuracia": 0.8888888888888888,
+      "precisao_macro": 0.8879509379509379,
+      "recall_macro": 0.888888888888889,
+      "f1_macro": 0.8880875851947888
+    },
+    {
+      "modelo": "SVM",
+      "otimizado": true,
+      "acuracia": 0.8571428571428571,
+      "precisao_macro": 0.8555116381203338,
+      "recall_macro": 0.8571428571428571,
+      "f1_macro": 0.8540142028514123
+    },
+    {
+      "modelo": "Naive Bayes",
+      "otimizado": true,
+      "acuracia": 0.8253968253968254,
+      "precisao_macro": 0.8339275103980986,
+      "recall_macro": 0.8253968253968255,
+      "f1_macro": 0.8250600661861371
+    }
+  ],
+  "top_features_random_forest": [
+    {
+      "feature": "area",
+      "importance": 0.22512286739264376
+    },
+    {
+      "feature": "perimeter",
+      "importance": 0.21450697792268378
+    },
+    {
+      "feature": "kernel_groove_length",
+      "importance": 0.1716029215516047
+    }
+  ],
+  "insights": [
+    "As três classes possuem 70 amostras cada, portanto o conjunto é balanceado.",
+    "Não foram encontrados valores ausentes no dataset.",
+    "Área, perímetro, comprimento e largura do núcleo apresentam forte correlação e ajudam a separar as variedades.",
+    "A padronização é necessária para modelos sensíveis à escala, principalmente KNN e SVM.",
+    "Modelos de margem e distância tiveram desempenho competitivo para o problema por causa da separação geométrica das classes."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "KNN": {
+    "best_params": {
+      "model__metric": "manhattan",
+      "model__n_neighbors": 3,
+      "model__weights": "uniform"
+    },
+    "best_cv_f1_macro": 0.9460975671501988
+  },
+  "SVM": {
+    "best_params": {
+      "model__C": 10,
+      "model__gamma": "scale",
+      "model__kernel": "rbf"
+    },
+    "best_cv_f1_macro": 0.9592844261574911
+  },
+  "Random Forest": {
+    "best_params": {
+      "model__max_depth": null,
+      "model__min_samples_leaf": 1,
+      "model__n_estimators": 350
+    },
+    "best_cv_f1_macro": 0.9096046440211201
+  },
+  "Naive Bayes": {
+    "best_params": {
+      "model__var_smoothing": 1e-10
+    },
+    "best_cv_f1_macro": 0.923387002860687
+  },
+  "Logistic Regression": {
+    "best_params": {
+      "model__C": 5,
+      "model__solver": "lbfgs"
+    },
+    "best_cv_f1_macro": 0.951359771978967
+  }
+}

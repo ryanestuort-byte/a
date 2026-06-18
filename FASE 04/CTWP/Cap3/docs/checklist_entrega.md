@@ -1,0 +1,24 @@
+# Checklist de entrega
+
+- [x] Notebook `.ipynb` criado.
+- [x] Dataset Seeds baixado da UCI.
+- [x] Primeiras linhas exibidas no notebook.
+- [x] Estatísticas descritivas calculadas.
+- [x] Distribuições visualizadas com histogramas.
+- [x] Boxplots gerados.
+- [x] Gráficos de dispersão/correlação gerados.
+- [x] Valores ausentes avaliados.
+- [x] Padronização aplicada quando necessário.
+- [x] Separação treino/teste realizada.
+- [x] Pelo menos três algoritmos comparados.
+- [x] KNN implementado.
+- [x] SVM implementado.
+- [x] Random Forest implementado.
+- [x] Naive Bayes implementado.
+- [x] Regressão Logística implementada.
+- [x] Acurácia, precisão, recall e F1-score avaliados.
+- [x] Matrizes de confusão geradas.
+- [x] Grid Search aplicado.
+- [x] Modelos otimizados avaliados.
+- [x] Insights finais documentados.
+- [x] Estrutura organizada em `FASE 04/CTWP/Cap3`.
